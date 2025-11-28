@@ -41,17 +41,17 @@ export default function StartScreen({ onStart }: StartScreenProps) {
             </motion.div>
 
             <Title level={1} className="!mb-2">
-              Ant Design Quiz
+              Ant Design Quiz Autonomy
             </Title>
             <Text className="text-lg text-gray-500 block mb-8">
-              Aprende los componentes de Ant Design jugando
+              El proposito de este kahoot es concoer los componentes de Antd para implementaciones futuras
             </Text>
 
             <div className="grid grid-cols-3 gap-4 mb-8">
               <Card size="small" className="bg-blue-50 border-blue-200">
                 <ClockCircleOutlined className="text-2xl text-blue-600 mb-2" />
                 <Text strong className="block">
-                  30 segundos
+                  10 segundos
                 </Text>
                 <Text className="text-sm text-gray-500">por pregunta</Text>
               </Card>

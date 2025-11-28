@@ -78,7 +78,7 @@ export default function QuestionScreen({
           </div>
 
           <Timer
-            seconds={30}
+            seconds={100}
             onTimeUp={handleTimeUp}
             isActive={isTimerActive}
           />

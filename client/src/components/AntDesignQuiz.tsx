@@ -20,7 +20,7 @@ interface AnswerResult {
 }
 
 const MAX_POINTS_PER_QUESTION = 100;
-const TIME_PER_QUESTION = 30;
+const TIME_PER_QUESTION = 300;
 
 export default function AntDesignQuiz() {
   const [gameState, setGameState] = useState<GameState>("start");

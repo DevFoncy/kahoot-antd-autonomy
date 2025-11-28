@@ -5,7 +5,7 @@ Juego interactivo estilo Kahoot para aprender los componentes de Ant Design. Dis
 
 ## Características
 - 10 preguntas sobre componentes de Ant Design (Button, Input, Select, Modal, Form, DatePicker, Table, Switch, Notification, Tag)
-- Temporizador de 30 segundos por pregunta
+- Temporizador de 10 segundos por pregunta
 - Visualización de componentes Ant Design funcionando en vivo
 - Sistema de puntuación con bonificación por velocidad
 - Pantalla de resultados con detalle de cada respuesta
@@ -36,7 +36,7 @@ Juego interactivo estilo Kahoot para aprender los componentes de Ant Design. Dis
 1. El usuario inicia el quiz desde la pantalla de bienvenida
 2. Se muestran 10 preguntas aleatorias sobre props de componentes Ant Design
 3. Cada pregunta muestra el componente funcionando en vivo
-4. 30 segundos para responder cada pregunta
+4. 10 segundos para responder cada pregunta
 5. Respuestas rápidas dan más puntos (hasta 150 pts por pregunta)
 6. Al final se muestra puntuación y detalle de respuestas
 
